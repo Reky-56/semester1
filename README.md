@@ -1,6 +1,6 @@
-# Семинар 3
+# Семинар 4
 
-Массив дээрх CRUD, router/controller, middleware.
+Middleware дараалал, validation, search route, .env.
 
 ## Ажиллуулах
 
