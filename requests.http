@@ -1,29 +1,29 @@
-### Үндсэн мэдээлэл - 200
-GET http://localhost:3000/
+### All books - 200
+GET http://localhost:3000/books
 
-### Серверийн төлөв - 200
-GET http://localhost:3000/health
+### Search - 200
+GET http://localhost:3000/books?q=node
 
-### Хэрэглэгч - 200
-GET http://localhost:3000/profile
+### Case insensitive - 200
+GET http://localhost:3000/books?q=NODE
 
-### Номын id - 200
-GET http://localhost:3000/books/1
+### Book 2 - 200
+GET http://localhost:3000/books/2
 
-### Өөр id - 200
+### Missing book - 404
 GET http://localhost:3000/books/99
 
-### Тоо биш id - семинарын жишээгээр id нь JSON-д null болно
+### Invalid id - 404
 GET http://localhost:3000/books/abc
 
-### Төслийн тухай - 200
-GET http://localhost:3000/about
+### All users without passwords - 200
+GET http://localhost:3000/users
 
-### 3 оюутны array - 200
-GET http://localhost:3000/students
+### User 1 - 200
+GET http://localhost:3000/users/1
 
-### 2 хичээлийн object array - 200
-GET http://localhost:3000/courses
+### Missing user - 404
+GET http://localhost:3000/users/99
 
-### Байхгүй зам - 404
-GET http://localhost:3000/nothing
+### Health - 200
+GET http://localhost:3000/health
