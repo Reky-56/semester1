@@ -1,29 +1,24 @@
-### All books - 200
-GET http://localhost:3000/books
+@base = http://localhost:3000
 
-### Search - 200
-GET http://localhost:3000/books?q=node
+GET {{base}}/books
 
-### Case insensitive - 200
-GET http://localhost:3000/books?q=NODE
+###
+GET {{base}}/books/1
 
-### Book 2 - 200
-GET http://localhost:3000/books/2
+###
+GET {{base}}/books/search?q=node
 
-### Missing book - 404
-GET http://localhost:3000/books/99
+###
+POST {{base}}/books
+Content-Type: application/json
 
-### Invalid id - 404
-GET http://localhost:3000/books/abc
+{"title": "Go", "price": 35000}
 
-### All users without passwords - 200
-GET http://localhost:3000/users
+###
+POST {{base}}/books
+Content-Type: application/json
 
-### User 1 - 200
-GET http://localhost:3000/users/1
+{}
 
-### Missing user - 404
-GET http://localhost:3000/users/99
-
-### Health - 200
-GET http://localhost:3000/health
+###
+GET {{base}}/unknown

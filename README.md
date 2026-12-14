@@ -1,6 +1,6 @@
-# Семинар 2
+# Семинар 3
 
-JavaScript, массив, хайлт, async/await.
+Массив дээрх CRUD, router/controller, middleware.
 
 ## Ажиллуулах
 
